@@ -1,0 +1,10 @@
+{
+  "name": "github-ci-pr-rescue-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/ci-pr-rescue.test.mjs",
+    "demo": "node tools/demo.mjs"
+  }
+}

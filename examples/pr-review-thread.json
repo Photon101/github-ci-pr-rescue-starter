@@ -1,0 +1,26 @@
+{
+  "pull_request": "https://github.com/example/acme/pull/42",
+  "threads": [
+    {
+      "path": "src/api/payments.ts",
+      "line": 88,
+      "resolved": false,
+      "author": "reviewer-a",
+      "body": "Please avoid reading STRIPE_SECRET_KEY at module import time. This breaks tests and local preview builds."
+    },
+    {
+      "path": "src/components/CheckoutForm.tsx",
+      "line": 42,
+      "resolved": false,
+      "author": "reviewer-b",
+      "body": "Remove the unused sessionToken or wire it into the retry request."
+    },
+    {
+      "path": "README.md",
+      "line": 12,
+      "resolved": true,
+      "author": "reviewer-a",
+      "body": "Resolved after the setup note was added."
+    }
+  ]
+}
